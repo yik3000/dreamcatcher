@@ -1,0 +1,31 @@
+services:
+  download:
+    profiles: ["setup"]
+    image: python:3.11-slim
+    volumes:
+      - ./models:/models
+    environment:
+      - HF_HOME=/models
+      - MODEL_NAME=gpt2-medium
+    entrypoint: bash -c
+    command:
+      - |
+        pip install transformer_lens && python -c "
+        import os
+        from transformer_lens import HookedTransformer
+        model = os.environ.get('MODEL_NAME', 'gpt2')
+        print(f'Downloading {model}...')
+        HookedTransformer.from_pretrained(model)
+        print(f'Done! {model} saved to /models')
+        "
+
+  analyze:
+    build: .
+    volumes:
+      - ./models:/models
+      - ./output:/output
+    environment:
+      - HF_HOME=/models
+      - HF_HUB_OFFLINE=1
+      - MODEL_NAME=gpt2-medium
+      - INPUT_TEXT=The acronym OSI stands for

@@ -1,0 +1,7 @@
+models/hub/
+models/*/
+!models/.gitkeep
+output/*.json
+!output/.gitkeep
+__pycache__/
+.claude
