@@ -1,0 +1,3111 @@
+{
+  "model": "gpt2-medium",
+  "input_text": "The capital of France is",
+  "tokens": [
+    "<|endoftext|>",
+    "The",
+    " capital",
+    " of",
+    " France",
+    " is"
+  ],
+  "generated_text": "<|endoftext|>The capital of France is the capital of France.\n\nThe capital of France is the capital of France.\n\nThe capital of France is the capital of France.\n",
+  "predictions": [
+    {
+      "token": " the",
+      "probability": 0.0601
+    },
+    {
+      "token": " a",
+      "probability": 0.0484
+    },
+    {
+      "token": " now",
+      "probability": 0.0265
+    },
+    {
+      "token": " Paris",
+      "probability": 0.0244
+    },
+    {
+      "token": " in",
+      "probability": 0.0233
+    }
+  ],
+  "mlp_top_neurons": {
+    "layer_0": [
+      {
+        "neuron": 2725,
+        "max_activation": 10.6834,
+        "position": 0,
+        "token": "<|endoftext|>"
+      },
+      {
+        "neuron": 2176,
+        "max_activation": 9.5393,
+        "position": 0,
+        "token": "<|endoftext|>"
+      },
+      {
+        "neuron": 842,
+        "max_activation": 6.5161,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 1198,
+        "max_activation": 6.3478,
+        "position": 4,
+        "token": " France"
+      },
+      {
+        "neuron": 366,
+        "max_activation": 5.1222,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 3459,
+        "max_activation": 4.9953,
+        "position": 5,
+        "token": " is"
+      },
+      {
+        "neuron": 2433,
+        "max_activation": 4.9015,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 2900,
+        "max_activation": 4.3447,
+        "position": 0,
+        "token": "<|endoftext|>"
+      },
+      {
+        "neuron": 3414,
+        "max_activation": 3.9556,
+        "position": 4,
+        "token": " France"
+      },
+      {
+        "neuron": 4055,
+        "max_activation": 3.7031,
+        "position": 3,
+        "token": " of"
+      }
+    ],
+    "layer_1": [
+      {
+        "neuron": 3466,
+        "max_activation": 5.2904,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 1991,
+        "max_activation": 5.2227,
+        "position": 4,
+        "token": " France"
+      },
+      {
+        "neuron": 188,
+        "max_activation": 4.6082,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 1441,
+        "max_activation": 3.9379,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 468,
+        "max_activation": 3.7575,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 1635,
+        "max_activation": 3.5743,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 2546,
+        "max_activation": 3.4252,
+        "position": 5,
+        "token": " is"
+      },
+      {
+        "neuron": 3074,
+        "max_activation": 3.3601,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 3395,
+        "max_activation": 3.28,
+        "position": 4,
+        "token": " France"
+      },
+      {
+        "neuron": 1718,
+        "max_activation": 3.2205,
+        "position": 4,
+        "token": " France"
+      }
+    ],
+    "layer_2": [
+      {
+        "neuron": 2790,
+        "max_activation": 8.7236,
+        "position": 0,
+        "token": "<|endoftext|>"
+      },
+      {
+        "neuron": 1208,
+        "max_activation": 5.8594,
+        "position": 0,
+        "token": "<|endoftext|>"
+      },
+      {
+        "neuron": 1817,
+        "max_activation": 5.7173,
+        "position": 0,
+        "token": "<|endoftext|>"
+      },
+      {
+        "neuron": 717,
+        "max_activation": 3.8846,
+        "position": 0,
+        "token": "<|endoftext|>"
+      },
+      {
+        "neuron": 1116,
+        "max_activation": 3.4251,
+        "position": 4,
+        "token": " France"
+      },
+      {
+        "neuron": 2097,
+        "max_activation": 2.9585,
+        "position": 0,
+        "token": "<|endoftext|>"
+      },
+      {
+        "neuron": 3310,
+        "max_activation": 2.9235,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 3970,
+        "max_activation": 2.7026,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 639,
+        "max_activation": 2.6903,
+        "position": 0,
+        "token": "<|endoftext|>"
+      },
+      {
+        "neuron": 440,
+        "max_activation": 2.6201,
+        "position": 4,
+        "token": " France"
+      }
+    ],
+    "layer_3": [
+      {
+        "neuron": 1852,
+        "max_activation": 71.5917,
+        "position": 0,
+        "token": "<|endoftext|>"
+      },
+      {
+        "neuron": 2510,
+        "max_activation": 43.9168,
+        "position": 0,
+        "token": "<|endoftext|>"
+      },
+      {
+        "neuron": 209,
+        "max_activation": 27.2275,
+        "position": 0,
+        "token": "<|endoftext|>"
+      },
+      {
+        "neuron": 116,
+        "max_activation": 24.0973,
+        "position": 0,
+        "token": "<|endoftext|>"
+      },
+      {
+        "neuron": 161,
+        "max_activation": 23.3842,
+        "position": 0,
+        "token": "<|endoftext|>"
+      },
+      {
+        "neuron": 1803,
+        "max_activation": 5.6725,
+        "position": 0,
+        "token": "<|endoftext|>"
+      },
+      {
+        "neuron": 2421,
+        "max_activation": 3.8604,
+        "position": 0,
+        "token": "<|endoftext|>"
+      },
+      {
+        "neuron": 743,
+        "max_activation": 3.5762,
+        "position": 0,
+        "token": "<|endoftext|>"
+      },
+      {
+        "neuron": 3153,
+        "max_activation": 3.2585,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 1346,
+        "max_activation": 3.1903,
+        "position": 0,
+        "token": "<|endoftext|>"
+      }
+    ],
+    "layer_4": [
+      {
+        "neuron": 1558,
+        "max_activation": 8.3939,
+        "position": 0,
+        "token": "<|endoftext|>"
+      },
+      {
+        "neuron": 2336,
+        "max_activation": 3.6407,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 3052,
+        "max_activation": 3.3366,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 2653,
+        "max_activation": 3.016,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 1461,
+        "max_activation": 3.0031,
+        "position": 0,
+        "token": "<|endoftext|>"
+      },
+      {
+        "neuron": 1434,
+        "max_activation": 2.6669,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 2585,
+        "max_activation": 2.5756,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 3927,
+        "max_activation": 2.3191,
+        "position": 0,
+        "token": "<|endoftext|>"
+      },
+      {
+        "neuron": 3113,
+        "max_activation": 2.0107,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 956,
+        "max_activation": 1.8928,
+        "position": 4,
+        "token": " France"
+      }
+    ],
+    "layer_5": [
+      {
+        "neuron": 1963,
+        "max_activation": 4.9906,
+        "position": 0,
+        "token": "<|endoftext|>"
+      },
+      {
+        "neuron": 3049,
+        "max_activation": 2.6342,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 441,
+        "max_activation": 2.5493,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 686,
+        "max_activation": 2.4639,
+        "position": 0,
+        "token": "<|endoftext|>"
+      },
+      {
+        "neuron": 3727,
+        "max_activation": 2.4534,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 3335,
+        "max_activation": 2.2816,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 2369,
+        "max_activation": 2.0635,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 2341,
+        "max_activation": 2.0241,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 740,
+        "max_activation": 1.952,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 417,
+        "max_activation": 1.9264,
+        "position": 2,
+        "token": " capital"
+      }
+    ],
+    "layer_6": [
+      {
+        "neuron": 3375,
+        "max_activation": 4.2231,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 1183,
+        "max_activation": 2.5401,
+        "position": 4,
+        "token": " France"
+      },
+      {
+        "neuron": 1438,
+        "max_activation": 2.439,
+        "position": 0,
+        "token": "<|endoftext|>"
+      },
+      {
+        "neuron": 3679,
+        "max_activation": 2.4089,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 2771,
+        "max_activation": 2.3618,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 3243,
+        "max_activation": 2.0121,
+        "position": 5,
+        "token": " is"
+      },
+      {
+        "neuron": 533,
+        "max_activation": 1.9893,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 2047,
+        "max_activation": 1.9448,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 3737,
+        "max_activation": 1.9153,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 1088,
+        "max_activation": 1.8183,
+        "position": 2,
+        "token": " capital"
+      }
+    ],
+    "layer_7": [
+      {
+        "neuron": 3765,
+        "max_activation": 6.0228,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 1146,
+        "max_activation": 2.5983,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 1705,
+        "max_activation": 2.0833,
+        "position": 5,
+        "token": " is"
+      },
+      {
+        "neuron": 2085,
+        "max_activation": 2.0571,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 912,
+        "max_activation": 1.9989,
+        "position": 5,
+        "token": " is"
+      },
+      {
+        "neuron": 1342,
+        "max_activation": 1.9526,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 3229,
+        "max_activation": 1.9123,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 1263,
+        "max_activation": 1.9084,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 52,
+        "max_activation": 1.881,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 2004,
+        "max_activation": 1.7795,
+        "position": 5,
+        "token": " is"
+      }
+    ],
+    "layer_8": [
+      {
+        "neuron": 2669,
+        "max_activation": 2.6515,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 3837,
+        "max_activation": 2.2682,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 1431,
+        "max_activation": 2.2451,
+        "position": 5,
+        "token": " is"
+      },
+      {
+        "neuron": 2302,
+        "max_activation": 2.1992,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 2311,
+        "max_activation": 2.089,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 4011,
+        "max_activation": 2.077,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 518,
+        "max_activation": 2.0095,
+        "position": 4,
+        "token": " France"
+      },
+      {
+        "neuron": 3259,
+        "max_activation": 1.8935,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 3161,
+        "max_activation": 1.8831,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 2980,
+        "max_activation": 1.8722,
+        "position": 3,
+        "token": " of"
+      }
+    ],
+    "layer_9": [
+      {
+        "neuron": 3216,
+        "max_activation": 4.1549,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 277,
+        "max_activation": 2.9356,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 3221,
+        "max_activation": 2.4543,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 215,
+        "max_activation": 2.4146,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 3890,
+        "max_activation": 2.1949,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 1584,
+        "max_activation": 2.1654,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 938,
+        "max_activation": 2.0994,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 1752,
+        "max_activation": 2.0161,
+        "position": 4,
+        "token": " France"
+      },
+      {
+        "neuron": 1462,
+        "max_activation": 1.9885,
+        "position": 4,
+        "token": " France"
+      },
+      {
+        "neuron": 1255,
+        "max_activation": 1.7215,
+        "position": 5,
+        "token": " is"
+      }
+    ],
+    "layer_10": [
+      {
+        "neuron": 2673,
+        "max_activation": 4.712,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 2963,
+        "max_activation": 3.152,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 3176,
+        "max_activation": 2.7777,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 730,
+        "max_activation": 2.3856,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 267,
+        "max_activation": 2.2202,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 1576,
+        "max_activation": 2.2116,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 575,
+        "max_activation": 2.1991,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 3831,
+        "max_activation": 2.1543,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 3888,
+        "max_activation": 2.1008,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 4081,
+        "max_activation": 1.9832,
+        "position": 5,
+        "token": " is"
+      }
+    ],
+    "layer_11": [
+      {
+        "neuron": 3663,
+        "max_activation": 3.682,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 3184,
+        "max_activation": 3.4218,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 1747,
+        "max_activation": 2.8785,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 2218,
+        "max_activation": 2.8014,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 2265,
+        "max_activation": 2.5587,
+        "position": 5,
+        "token": " is"
+      },
+      {
+        "neuron": 1147,
+        "max_activation": 2.3284,
+        "position": 4,
+        "token": " France"
+      },
+      {
+        "neuron": 268,
+        "max_activation": 2.0524,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 1127,
+        "max_activation": 1.9035,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 2509,
+        "max_activation": 1.8053,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 3610,
+        "max_activation": 1.8003,
+        "position": 2,
+        "token": " capital"
+      }
+    ],
+    "layer_12": [
+      {
+        "neuron": 591,
+        "max_activation": 3.702,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 3751,
+        "max_activation": 2.3436,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 106,
+        "max_activation": 1.9441,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 3050,
+        "max_activation": 1.938,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 2866,
+        "max_activation": 1.7547,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 1078,
+        "max_activation": 1.7383,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 807,
+        "max_activation": 1.707,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 2393,
+        "max_activation": 1.7055,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 4006,
+        "max_activation": 1.701,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 2073,
+        "max_activation": 1.7008,
+        "position": 5,
+        "token": " is"
+      }
+    ],
+    "layer_13": [
+      {
+        "neuron": 3042,
+        "max_activation": 4.6131,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 2999,
+        "max_activation": 3.0795,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 846,
+        "max_activation": 2.7582,
+        "position": 4,
+        "token": " France"
+      },
+      {
+        "neuron": 816,
+        "max_activation": 2.4607,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 1868,
+        "max_activation": 2.4575,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 2420,
+        "max_activation": 2.3198,
+        "position": 5,
+        "token": " is"
+      },
+      {
+        "neuron": 2980,
+        "max_activation": 1.9023,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 610,
+        "max_activation": 1.8846,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 3937,
+        "max_activation": 1.7244,
+        "position": 5,
+        "token": " is"
+      },
+      {
+        "neuron": 3056,
+        "max_activation": 1.7028,
+        "position": 2,
+        "token": " capital"
+      }
+    ],
+    "layer_14": [
+      {
+        "neuron": 3645,
+        "max_activation": 5.1504,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 2642,
+        "max_activation": 3.3406,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 904,
+        "max_activation": 3.2343,
+        "position": 4,
+        "token": " France"
+      },
+      {
+        "neuron": 1506,
+        "max_activation": 2.8713,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 3458,
+        "max_activation": 2.7966,
+        "position": 5,
+        "token": " is"
+      },
+      {
+        "neuron": 412,
+        "max_activation": 2.3072,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 1479,
+        "max_activation": 2.0526,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 2309,
+        "max_activation": 1.9954,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 526,
+        "max_activation": 1.8967,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 539,
+        "max_activation": 1.8146,
+        "position": 2,
+        "token": " capital"
+      }
+    ],
+    "layer_15": [
+      {
+        "neuron": 2411,
+        "max_activation": 3.5235,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 1379,
+        "max_activation": 3.3764,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 1664,
+        "max_activation": 3.2637,
+        "position": 5,
+        "token": " is"
+      },
+      {
+        "neuron": 3996,
+        "max_activation": 2.7523,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 1167,
+        "max_activation": 2.4355,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 2354,
+        "max_activation": 2.0527,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 1150,
+        "max_activation": 2.0213,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 122,
+        "max_activation": 1.9926,
+        "position": 5,
+        "token": " is"
+      },
+      {
+        "neuron": 1921,
+        "max_activation": 1.9052,
+        "position": 4,
+        "token": " France"
+      },
+      {
+        "neuron": 2989,
+        "max_activation": 1.8994,
+        "position": 2,
+        "token": " capital"
+      }
+    ],
+    "layer_16": [
+      {
+        "neuron": 140,
+        "max_activation": 6.0647,
+        "position": 0,
+        "token": "<|endoftext|>"
+      },
+      {
+        "neuron": 2870,
+        "max_activation": 4.6286,
+        "position": 5,
+        "token": " is"
+      },
+      {
+        "neuron": 2368,
+        "max_activation": 2.5317,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 1576,
+        "max_activation": 2.4613,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 1496,
+        "max_activation": 2.3965,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 1397,
+        "max_activation": 2.0826,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 1738,
+        "max_activation": 2.0543,
+        "position": 5,
+        "token": " is"
+      },
+      {
+        "neuron": 1972,
+        "max_activation": 1.8777,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 2516,
+        "max_activation": 1.8462,
+        "position": 5,
+        "token": " is"
+      },
+      {
+        "neuron": 701,
+        "max_activation": 1.7888,
+        "position": 4,
+        "token": " France"
+      }
+    ],
+    "layer_17": [
+      {
+        "neuron": 1364,
+        "max_activation": 2.7793,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 3801,
+        "max_activation": 2.6729,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 1866,
+        "max_activation": 2.6604,
+        "position": 5,
+        "token": " is"
+      },
+      {
+        "neuron": 3685,
+        "max_activation": 2.3931,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 3626,
+        "max_activation": 2.1849,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 1644,
+        "max_activation": 2.16,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 2824,
+        "max_activation": 1.965,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 323,
+        "max_activation": 1.9143,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 3523,
+        "max_activation": 1.7471,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 108,
+        "max_activation": 1.7465,
+        "position": 3,
+        "token": " of"
+      }
+    ],
+    "layer_18": [
+      {
+        "neuron": 919,
+        "max_activation": 5.4544,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 646,
+        "max_activation": 2.7316,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 3730,
+        "max_activation": 2.5582,
+        "position": 5,
+        "token": " is"
+      },
+      {
+        "neuron": 873,
+        "max_activation": 2.5435,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 2131,
+        "max_activation": 2.3081,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 3814,
+        "max_activation": 2.1994,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 4009,
+        "max_activation": 1.9398,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 3253,
+        "max_activation": 1.9394,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 1867,
+        "max_activation": 1.7965,
+        "position": 5,
+        "token": " is"
+      },
+      {
+        "neuron": 1195,
+        "max_activation": 1.7941,
+        "position": 1,
+        "token": "The"
+      }
+    ],
+    "layer_19": [
+      {
+        "neuron": 1082,
+        "max_activation": 4.8762,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 2882,
+        "max_activation": 4.0772,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 2191,
+        "max_activation": 2.9019,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 453,
+        "max_activation": 2.2616,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 2325,
+        "max_activation": 2.2279,
+        "position": 5,
+        "token": " is"
+      },
+      {
+        "neuron": 1480,
+        "max_activation": 1.99,
+        "position": 5,
+        "token": " is"
+      },
+      {
+        "neuron": 928,
+        "max_activation": 1.9426,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 3316,
+        "max_activation": 1.9421,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 1957,
+        "max_activation": 1.8369,
+        "position": 5,
+        "token": " is"
+      },
+      {
+        "neuron": 2967,
+        "max_activation": 1.7906,
+        "position": 5,
+        "token": " is"
+      }
+    ],
+    "layer_20": [
+      {
+        "neuron": 2820,
+        "max_activation": 7.7516,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 296,
+        "max_activation": 3.0869,
+        "position": 5,
+        "token": " is"
+      },
+      {
+        "neuron": 474,
+        "max_activation": 2.9338,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 48,
+        "max_activation": 2.8104,
+        "position": 5,
+        "token": " is"
+      },
+      {
+        "neuron": 3005,
+        "max_activation": 2.6949,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 463,
+        "max_activation": 2.4249,
+        "position": 5,
+        "token": " is"
+      },
+      {
+        "neuron": 2003,
+        "max_activation": 2.2879,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 168,
+        "max_activation": 2.2364,
+        "position": 5,
+        "token": " is"
+      },
+      {
+        "neuron": 347,
+        "max_activation": 2.2196,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 2922,
+        "max_activation": 2.1378,
+        "position": 5,
+        "token": " is"
+      }
+    ],
+    "layer_21": [
+      {
+        "neuron": 3336,
+        "max_activation": 7.7984,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 666,
+        "max_activation": 3.6113,
+        "position": 5,
+        "token": " is"
+      },
+      {
+        "neuron": 1425,
+        "max_activation": 3.4114,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 2469,
+        "max_activation": 3.0375,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 3221,
+        "max_activation": 2.7282,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 178,
+        "max_activation": 2.7166,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 2327,
+        "max_activation": 2.7028,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 2156,
+        "max_activation": 2.4557,
+        "position": 5,
+        "token": " is"
+      },
+      {
+        "neuron": 3648,
+        "max_activation": 2.4197,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 3638,
+        "max_activation": 2.3649,
+        "position": 4,
+        "token": " France"
+      }
+    ],
+    "layer_22": [
+      {
+        "neuron": 1638,
+        "max_activation": 8.4158,
+        "position": 0,
+        "token": "<|endoftext|>"
+      },
+      {
+        "neuron": 3980,
+        "max_activation": 7.787,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 2166,
+        "max_activation": 5.2955,
+        "position": 0,
+        "token": "<|endoftext|>"
+      },
+      {
+        "neuron": 1452,
+        "max_activation": 4.9424,
+        "position": 2,
+        "token": " capital"
+      },
+      {
+        "neuron": 209,
+        "max_activation": 4.5216,
+        "position": 4,
+        "token": " France"
+      },
+      {
+        "neuron": 274,
+        "max_activation": 4.5181,
+        "position": 0,
+        "token": "<|endoftext|>"
+      },
+      {
+        "neuron": 3420,
+        "max_activation": 4.5154,
+        "position": 0,
+        "token": "<|endoftext|>"
+      },
+      {
+        "neuron": 17,
+        "max_activation": 4.4656,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 535,
+        "max_activation": 4.2996,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 1884,
+        "max_activation": 4.0203,
+        "position": 0,
+        "token": "<|endoftext|>"
+      }
+    ],
+    "layer_23": [
+      {
+        "neuron": 816,
+        "max_activation": 5.5171,
+        "position": 3,
+        "token": " of"
+      },
+      {
+        "neuron": 2813,
+        "max_activation": 4.4874,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 3166,
+        "max_activation": 4.2749,
+        "position": 5,
+        "token": " is"
+      },
+      {
+        "neuron": 2345,
+        "max_activation": 3.8381,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 2485,
+        "max_activation": 3.6875,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 2488,
+        "max_activation": 3.6206,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 3486,
+        "max_activation": 3.6187,
+        "position": 0,
+        "token": "<|endoftext|>"
+      },
+      {
+        "neuron": 3383,
+        "max_activation": 3.6182,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 1499,
+        "max_activation": 3.5458,
+        "position": 1,
+        "token": "The"
+      },
+      {
+        "neuron": 1603,
+        "max_activation": 3.2337,
+        "position": 1,
+        "token": "The"
+      }
+    ]
+  },
+  "attention_head_strength": {
+    "layer_0": [
+      {
+        "head": 4,
+        "avg_strength": 0.6975
+      },
+      {
+        "head": 2,
+        "avg_strength": 0.5916
+      },
+      {
+        "head": 11,
+        "avg_strength": 0.5868
+      },
+      {
+        "head": 9,
+        "avg_strength": 0.5267
+      },
+      {
+        "head": 6,
+        "avg_strength": 0.5262
+      },
+      {
+        "head": 7,
+        "avg_strength": 0.5118
+      },
+      {
+        "head": 0,
+        "avg_strength": 0.4746
+      },
+      {
+        "head": 5,
+        "avg_strength": 0.4164
+      },
+      {
+        "head": 10,
+        "avg_strength": 0.415
+      },
+      {
+        "head": 14,
+        "avg_strength": 0.4005
+      },
+      {
+        "head": 8,
+        "avg_strength": 0.3878
+      },
+      {
+        "head": 15,
+        "avg_strength": 0.3691
+      },
+      {
+        "head": 1,
+        "avg_strength": 0.3525
+      },
+      {
+        "head": 3,
+        "avg_strength": 0.3478
+      },
+      {
+        "head": 13,
+        "avg_strength": 0.3308
+      },
+      {
+        "head": 12,
+        "avg_strength": 0.3263
+      }
+    ],
+    "layer_1": [
+      {
+        "head": 13,
+        "avg_strength": 3.2174
+      },
+      {
+        "head": 4,
+        "avg_strength": 2.7166
+      },
+      {
+        "head": 5,
+        "avg_strength": 2.6015
+      },
+      {
+        "head": 7,
+        "avg_strength": 2.5921
+      },
+      {
+        "head": 6,
+        "avg_strength": 2.4755
+      },
+      {
+        "head": 0,
+        "avg_strength": 2.3956
+      },
+      {
+        "head": 1,
+        "avg_strength": 2.3618
+      },
+      {
+        "head": 14,
+        "avg_strength": 2.1458
+      },
+      {
+        "head": 15,
+        "avg_strength": 2.0173
+      },
+      {
+        "head": 3,
+        "avg_strength": 1.9664
+      },
+      {
+        "head": 10,
+        "avg_strength": 1.9369
+      },
+      {
+        "head": 8,
+        "avg_strength": 1.6989
+      },
+      {
+        "head": 11,
+        "avg_strength": 1.6041
+      },
+      {
+        "head": 2,
+        "avg_strength": 1.4288
+      },
+      {
+        "head": 9,
+        "avg_strength": 1.407
+      },
+      {
+        "head": 12,
+        "avg_strength": 1.3349
+      }
+    ],
+    "layer_2": [
+      {
+        "head": 8,
+        "avg_strength": 3.1161
+      },
+      {
+        "head": 2,
+        "avg_strength": 3.0956
+      },
+      {
+        "head": 0,
+        "avg_strength": 3.0228
+      },
+      {
+        "head": 14,
+        "avg_strength": 2.8784
+      },
+      {
+        "head": 10,
+        "avg_strength": 2.5366
+      },
+      {
+        "head": 9,
+        "avg_strength": 2.4791
+      },
+      {
+        "head": 15,
+        "avg_strength": 2.4592
+      },
+      {
+        "head": 1,
+        "avg_strength": 2.4488
+      },
+      {
+        "head": 5,
+        "avg_strength": 2.1915
+      },
+      {
+        "head": 13,
+        "avg_strength": 2.1655
+      },
+      {
+        "head": 3,
+        "avg_strength": 2.141
+      },
+      {
+        "head": 4,
+        "avg_strength": 2.1357
+      },
+      {
+        "head": 12,
+        "avg_strength": 2.0055
+      },
+      {
+        "head": 6,
+        "avg_strength": 1.9394
+      },
+      {
+        "head": 11,
+        "avg_strength": 1.8948
+      },
+      {
+        "head": 7,
+        "avg_strength": 1.8193
+      }
+    ],
+    "layer_3": [
+      {
+        "head": 9,
+        "avg_strength": 2.685
+      },
+      {
+        "head": 2,
+        "avg_strength": 2.5858
+      },
+      {
+        "head": 15,
+        "avg_strength": 2.53
+      },
+      {
+        "head": 13,
+        "avg_strength": 2.4829
+      },
+      {
+        "head": 10,
+        "avg_strength": 2.3709
+      },
+      {
+        "head": 11,
+        "avg_strength": 2.3574
+      },
+      {
+        "head": 3,
+        "avg_strength": 2.3323
+      },
+      {
+        "head": 4,
+        "avg_strength": 2.1843
+      },
+      {
+        "head": 5,
+        "avg_strength": 2.0889
+      },
+      {
+        "head": 8,
+        "avg_strength": 1.9518
+      },
+      {
+        "head": 6,
+        "avg_strength": 1.6995
+      },
+      {
+        "head": 1,
+        "avg_strength": 1.4093
+      },
+      {
+        "head": 14,
+        "avg_strength": 1.2556
+      },
+      {
+        "head": 0,
+        "avg_strength": 1.172
+      },
+      {
+        "head": 7,
+        "avg_strength": 1.0128
+      },
+      {
+        "head": 12,
+        "avg_strength": 0.8545
+      }
+    ],
+    "layer_4": [
+      {
+        "head": 12,
+        "avg_strength": 3.011
+      },
+      {
+        "head": 13,
+        "avg_strength": 2.3513
+      },
+      {
+        "head": 1,
+        "avg_strength": 2.3314
+      },
+      {
+        "head": 7,
+        "avg_strength": 2.03
+      },
+      {
+        "head": 4,
+        "avg_strength": 1.6662
+      },
+      {
+        "head": 10,
+        "avg_strength": 1.6372
+      },
+      {
+        "head": 11,
+        "avg_strength": 1.6204
+      },
+      {
+        "head": 2,
+        "avg_strength": 1.5535
+      },
+      {
+        "head": 3,
+        "avg_strength": 1.157
+      },
+      {
+        "head": 8,
+        "avg_strength": 1.1265
+      },
+      {
+        "head": 14,
+        "avg_strength": 1.0748
+      },
+      {
+        "head": 6,
+        "avg_strength": 0.8379
+      },
+      {
+        "head": 5,
+        "avg_strength": 0.7672
+      },
+      {
+        "head": 15,
+        "avg_strength": 0.7025
+      },
+      {
+        "head": 0,
+        "avg_strength": 0.5152
+      },
+      {
+        "head": 9,
+        "avg_strength": 0.5151
+      }
+    ],
+    "layer_5": [
+      {
+        "head": 13,
+        "avg_strength": 3.2041
+      },
+      {
+        "head": 11,
+        "avg_strength": 2.5941
+      },
+      {
+        "head": 9,
+        "avg_strength": 1.5139
+      },
+      {
+        "head": 2,
+        "avg_strength": 1.4921
+      },
+      {
+        "head": 3,
+        "avg_strength": 1.4911
+      },
+      {
+        "head": 8,
+        "avg_strength": 1.4694
+      },
+      {
+        "head": 15,
+        "avg_strength": 1.3235
+      },
+      {
+        "head": 5,
+        "avg_strength": 1.2511
+      },
+      {
+        "head": 4,
+        "avg_strength": 1.2135
+      },
+      {
+        "head": 7,
+        "avg_strength": 1.1181
+      },
+      {
+        "head": 0,
+        "avg_strength": 1.0505
+      },
+      {
+        "head": 14,
+        "avg_strength": 0.8104
+      },
+      {
+        "head": 6,
+        "avg_strength": 0.7868
+      },
+      {
+        "head": 12,
+        "avg_strength": 0.698
+      },
+      {
+        "head": 1,
+        "avg_strength": 0.6282
+      },
+      {
+        "head": 10,
+        "avg_strength": 0.5721
+      }
+    ],
+    "layer_6": [
+      {
+        "head": 7,
+        "avg_strength": 2.6022
+      },
+      {
+        "head": 5,
+        "avg_strength": 2.3759
+      },
+      {
+        "head": 1,
+        "avg_strength": 2.2523
+      },
+      {
+        "head": 10,
+        "avg_strength": 2.0789
+      },
+      {
+        "head": 15,
+        "avg_strength": 2.0601
+      },
+      {
+        "head": 4,
+        "avg_strength": 1.5795
+      },
+      {
+        "head": 9,
+        "avg_strength": 1.4678
+      },
+      {
+        "head": 6,
+        "avg_strength": 1.1797
+      },
+      {
+        "head": 0,
+        "avg_strength": 1.0758
+      },
+      {
+        "head": 11,
+        "avg_strength": 1.0278
+      },
+      {
+        "head": 2,
+        "avg_strength": 0.9695
+      },
+      {
+        "head": 14,
+        "avg_strength": 0.9566
+      },
+      {
+        "head": 12,
+        "avg_strength": 0.8604
+      },
+      {
+        "head": 8,
+        "avg_strength": 0.674
+      },
+      {
+        "head": 3,
+        "avg_strength": 0.4879
+      },
+      {
+        "head": 13,
+        "avg_strength": 0.4311
+      }
+    ],
+    "layer_7": [
+      {
+        "head": 14,
+        "avg_strength": 2.607
+      },
+      {
+        "head": 2,
+        "avg_strength": 2.2716
+      },
+      {
+        "head": 9,
+        "avg_strength": 2.1045
+      },
+      {
+        "head": 13,
+        "avg_strength": 1.8807
+      },
+      {
+        "head": 10,
+        "avg_strength": 1.7547
+      },
+      {
+        "head": 0,
+        "avg_strength": 1.7494
+      },
+      {
+        "head": 4,
+        "avg_strength": 1.2481
+      },
+      {
+        "head": 5,
+        "avg_strength": 1.1302
+      },
+      {
+        "head": 6,
+        "avg_strength": 1.1005
+      },
+      {
+        "head": 3,
+        "avg_strength": 0.9946
+      },
+      {
+        "head": 1,
+        "avg_strength": 0.9786
+      },
+      {
+        "head": 11,
+        "avg_strength": 0.7795
+      },
+      {
+        "head": 12,
+        "avg_strength": 0.7734
+      },
+      {
+        "head": 8,
+        "avg_strength": 0.5848
+      },
+      {
+        "head": 7,
+        "avg_strength": 0.5139
+      },
+      {
+        "head": 15,
+        "avg_strength": 0.485
+      }
+    ],
+    "layer_8": [
+      {
+        "head": 6,
+        "avg_strength": 2.0965
+      },
+      {
+        "head": 8,
+        "avg_strength": 2.0415
+      },
+      {
+        "head": 9,
+        "avg_strength": 1.9734
+      },
+      {
+        "head": 3,
+        "avg_strength": 1.7444
+      },
+      {
+        "head": 14,
+        "avg_strength": 1.7341
+      },
+      {
+        "head": 7,
+        "avg_strength": 1.6547
+      },
+      {
+        "head": 1,
+        "avg_strength": 1.4709
+      },
+      {
+        "head": 15,
+        "avg_strength": 1.1831
+      },
+      {
+        "head": 12,
+        "avg_strength": 1.0721
+      },
+      {
+        "head": 11,
+        "avg_strength": 0.9497
+      },
+      {
+        "head": 4,
+        "avg_strength": 0.8986
+      },
+      {
+        "head": 0,
+        "avg_strength": 0.8416
+      },
+      {
+        "head": 5,
+        "avg_strength": 0.8258
+      },
+      {
+        "head": 2,
+        "avg_strength": 0.6075
+      },
+      {
+        "head": 10,
+        "avg_strength": 0.531
+      },
+      {
+        "head": 13,
+        "avg_strength": 0.4457
+      }
+    ],
+    "layer_9": [
+      {
+        "head": 3,
+        "avg_strength": 2.6158
+      },
+      {
+        "head": 15,
+        "avg_strength": 2.1801
+      },
+      {
+        "head": 13,
+        "avg_strength": 2.0156
+      },
+      {
+        "head": 12,
+        "avg_strength": 1.6934
+      },
+      {
+        "head": 9,
+        "avg_strength": 1.4543
+      },
+      {
+        "head": 11,
+        "avg_strength": 1.3964
+      },
+      {
+        "head": 2,
+        "avg_strength": 1.0801
+      },
+      {
+        "head": 0,
+        "avg_strength": 1.0799
+      },
+      {
+        "head": 14,
+        "avg_strength": 1.0736
+      },
+      {
+        "head": 1,
+        "avg_strength": 1.0397
+      },
+      {
+        "head": 5,
+        "avg_strength": 1.0101
+      },
+      {
+        "head": 10,
+        "avg_strength": 0.8087
+      },
+      {
+        "head": 7,
+        "avg_strength": 0.6229
+      },
+      {
+        "head": 6,
+        "avg_strength": 0.6108
+      },
+      {
+        "head": 8,
+        "avg_strength": 0.6106
+      },
+      {
+        "head": 4,
+        "avg_strength": 0.5839
+      }
+    ],
+    "layer_10": [
+      {
+        "head": 10,
+        "avg_strength": 2.303
+      },
+      {
+        "head": 7,
+        "avg_strength": 1.5768
+      },
+      {
+        "head": 12,
+        "avg_strength": 1.381
+      },
+      {
+        "head": 14,
+        "avg_strength": 1.2065
+      },
+      {
+        "head": 4,
+        "avg_strength": 1.1436
+      },
+      {
+        "head": 6,
+        "avg_strength": 1.1269
+      },
+      {
+        "head": 0,
+        "avg_strength": 1.093
+      },
+      {
+        "head": 5,
+        "avg_strength": 1.0146
+      },
+      {
+        "head": 13,
+        "avg_strength": 0.9977
+      },
+      {
+        "head": 15,
+        "avg_strength": 0.8898
+      },
+      {
+        "head": 11,
+        "avg_strength": 0.8828
+      },
+      {
+        "head": 2,
+        "avg_strength": 0.7946
+      },
+      {
+        "head": 1,
+        "avg_strength": 0.7758
+      },
+      {
+        "head": 3,
+        "avg_strength": 0.695
+      },
+      {
+        "head": 9,
+        "avg_strength": 0.6464
+      },
+      {
+        "head": 8,
+        "avg_strength": 0.5575
+      }
+    ],
+    "layer_11": [
+      {
+        "head": 13,
+        "avg_strength": 1.7608
+      },
+      {
+        "head": 12,
+        "avg_strength": 1.5909
+      },
+      {
+        "head": 15,
+        "avg_strength": 1.2568
+      },
+      {
+        "head": 6,
+        "avg_strength": 1.232
+      },
+      {
+        "head": 2,
+        "avg_strength": 1.2021
+      },
+      {
+        "head": 14,
+        "avg_strength": 1.1287
+      },
+      {
+        "head": 7,
+        "avg_strength": 0.9789
+      },
+      {
+        "head": 8,
+        "avg_strength": 0.9635
+      },
+      {
+        "head": 9,
+        "avg_strength": 0.9219
+      },
+      {
+        "head": 0,
+        "avg_strength": 0.7998
+      },
+      {
+        "head": 1,
+        "avg_strength": 0.771
+      },
+      {
+        "head": 4,
+        "avg_strength": 0.7434
+      },
+      {
+        "head": 10,
+        "avg_strength": 0.6882
+      },
+      {
+        "head": 5,
+        "avg_strength": 0.6786
+      },
+      {
+        "head": 11,
+        "avg_strength": 0.5078
+      },
+      {
+        "head": 3,
+        "avg_strength": 0.4877
+      }
+    ],
+    "layer_12": [
+      {
+        "head": 10,
+        "avg_strength": 1.5685
+      },
+      {
+        "head": 14,
+        "avg_strength": 1.4002
+      },
+      {
+        "head": 12,
+        "avg_strength": 1.3343
+      },
+      {
+        "head": 5,
+        "avg_strength": 1.2096
+      },
+      {
+        "head": 8,
+        "avg_strength": 1.163
+      },
+      {
+        "head": 15,
+        "avg_strength": 1.123
+      },
+      {
+        "head": 1,
+        "avg_strength": 1.0772
+      },
+      {
+        "head": 7,
+        "avg_strength": 0.9137
+      },
+      {
+        "head": 3,
+        "avg_strength": 0.8456
+      },
+      {
+        "head": 9,
+        "avg_strength": 0.8197
+      },
+      {
+        "head": 6,
+        "avg_strength": 0.8014
+      },
+      {
+        "head": 13,
+        "avg_strength": 0.5959
+      },
+      {
+        "head": 0,
+        "avg_strength": 0.5753
+      },
+      {
+        "head": 11,
+        "avg_strength": 0.4768
+      },
+      {
+        "head": 2,
+        "avg_strength": 0.4743
+      },
+      {
+        "head": 4,
+        "avg_strength": 0.4595
+      }
+    ],
+    "layer_13": [
+      {
+        "head": 3,
+        "avg_strength": 1.5732
+      },
+      {
+        "head": 7,
+        "avg_strength": 1.3407
+      },
+      {
+        "head": 5,
+        "avg_strength": 1.2632
+      },
+      {
+        "head": 4,
+        "avg_strength": 1.1707
+      },
+      {
+        "head": 9,
+        "avg_strength": 1.152
+      },
+      {
+        "head": 0,
+        "avg_strength": 1.1452
+      },
+      {
+        "head": 13,
+        "avg_strength": 1.1259
+      },
+      {
+        "head": 10,
+        "avg_strength": 0.9781
+      },
+      {
+        "head": 14,
+        "avg_strength": 0.8987
+      },
+      {
+        "head": 15,
+        "avg_strength": 0.8885
+      },
+      {
+        "head": 11,
+        "avg_strength": 0.7904
+      },
+      {
+        "head": 8,
+        "avg_strength": 0.7881
+      },
+      {
+        "head": 6,
+        "avg_strength": 0.7662
+      },
+      {
+        "head": 12,
+        "avg_strength": 0.5588
+      },
+      {
+        "head": 1,
+        "avg_strength": 0.5484
+      },
+      {
+        "head": 2,
+        "avg_strength": 0.4536
+      }
+    ],
+    "layer_14": [
+      {
+        "head": 6,
+        "avg_strength": 1.8192
+      },
+      {
+        "head": 13,
+        "avg_strength": 1.7432
+      },
+      {
+        "head": 4,
+        "avg_strength": 1.5322
+      },
+      {
+        "head": 7,
+        "avg_strength": 1.4504
+      },
+      {
+        "head": 3,
+        "avg_strength": 1.0644
+      },
+      {
+        "head": 12,
+        "avg_strength": 0.9963
+      },
+      {
+        "head": 10,
+        "avg_strength": 0.9914
+      },
+      {
+        "head": 2,
+        "avg_strength": 0.8339
+      },
+      {
+        "head": 8,
+        "avg_strength": 0.8016
+      },
+      {
+        "head": 15,
+        "avg_strength": 0.6597
+      },
+      {
+        "head": 5,
+        "avg_strength": 0.6049
+      },
+      {
+        "head": 11,
+        "avg_strength": 0.5749
+      },
+      {
+        "head": 1,
+        "avg_strength": 0.5734
+      },
+      {
+        "head": 14,
+        "avg_strength": 0.5437
+      },
+      {
+        "head": 9,
+        "avg_strength": 0.5283
+      },
+      {
+        "head": 0,
+        "avg_strength": 0.4723
+      }
+    ],
+    "layer_15": [
+      {
+        "head": 0,
+        "avg_strength": 1.9273
+      },
+      {
+        "head": 7,
+        "avg_strength": 1.9032
+      },
+      {
+        "head": 1,
+        "avg_strength": 1.7831
+      },
+      {
+        "head": 8,
+        "avg_strength": 1.5401
+      },
+      {
+        "head": 13,
+        "avg_strength": 1.5322
+      },
+      {
+        "head": 10,
+        "avg_strength": 1.3375
+      },
+      {
+        "head": 15,
+        "avg_strength": 1.2719
+      },
+      {
+        "head": 4,
+        "avg_strength": 1.2635
+      },
+      {
+        "head": 11,
+        "avg_strength": 1.1697
+      },
+      {
+        "head": 5,
+        "avg_strength": 0.9924
+      },
+      {
+        "head": 14,
+        "avg_strength": 0.8973
+      },
+      {
+        "head": 6,
+        "avg_strength": 0.8105
+      },
+      {
+        "head": 3,
+        "avg_strength": 0.7836
+      },
+      {
+        "head": 2,
+        "avg_strength": 0.7672
+      },
+      {
+        "head": 12,
+        "avg_strength": 0.7292
+      },
+      {
+        "head": 9,
+        "avg_strength": 0.6463
+      }
+    ],
+    "layer_16": [
+      {
+        "head": 7,
+        "avg_strength": 1.8131
+      },
+      {
+        "head": 6,
+        "avg_strength": 1.0867
+      },
+      {
+        "head": 2,
+        "avg_strength": 1.0298
+      },
+      {
+        "head": 5,
+        "avg_strength": 1.0282
+      },
+      {
+        "head": 4,
+        "avg_strength": 0.9628
+      },
+      {
+        "head": 12,
+        "avg_strength": 0.8729
+      },
+      {
+        "head": 8,
+        "avg_strength": 0.6044
+      },
+      {
+        "head": 9,
+        "avg_strength": 0.595
+      },
+      {
+        "head": 0,
+        "avg_strength": 0.587
+      },
+      {
+        "head": 10,
+        "avg_strength": 0.5818
+      },
+      {
+        "head": 14,
+        "avg_strength": 0.5689
+      },
+      {
+        "head": 1,
+        "avg_strength": 0.5186
+      },
+      {
+        "head": 11,
+        "avg_strength": 0.5032
+      },
+      {
+        "head": 3,
+        "avg_strength": 0.5016
+      },
+      {
+        "head": 13,
+        "avg_strength": 0.4949
+      },
+      {
+        "head": 15,
+        "avg_strength": 0.4192
+      }
+    ],
+    "layer_17": [
+      {
+        "head": 11,
+        "avg_strength": 1.7979
+      },
+      {
+        "head": 12,
+        "avg_strength": 1.5732
+      },
+      {
+        "head": 6,
+        "avg_strength": 1.2511
+      },
+      {
+        "head": 15,
+        "avg_strength": 1.1254
+      },
+      {
+        "head": 10,
+        "avg_strength": 1.0377
+      },
+      {
+        "head": 4,
+        "avg_strength": 0.9563
+      },
+      {
+        "head": 13,
+        "avg_strength": 0.7617
+      },
+      {
+        "head": 9,
+        "avg_strength": 0.7418
+      },
+      {
+        "head": 0,
+        "avg_strength": 0.7142
+      },
+      {
+        "head": 14,
+        "avg_strength": 0.7016
+      },
+      {
+        "head": 7,
+        "avg_strength": 0.6809
+      },
+      {
+        "head": 5,
+        "avg_strength": 0.6412
+      },
+      {
+        "head": 1,
+        "avg_strength": 0.4905
+      },
+      {
+        "head": 3,
+        "avg_strength": 0.4874
+      },
+      {
+        "head": 2,
+        "avg_strength": 0.434
+      },
+      {
+        "head": 8,
+        "avg_strength": 0.4051
+      }
+    ],
+    "layer_18": [
+      {
+        "head": 3,
+        "avg_strength": 2.2975
+      },
+      {
+        "head": 15,
+        "avg_strength": 1.3723
+      },
+      {
+        "head": 9,
+        "avg_strength": 1.1064
+      },
+      {
+        "head": 10,
+        "avg_strength": 0.9804
+      },
+      {
+        "head": 6,
+        "avg_strength": 0.8683
+      },
+      {
+        "head": 8,
+        "avg_strength": 0.7637
+      },
+      {
+        "head": 2,
+        "avg_strength": 0.7468
+      },
+      {
+        "head": 11,
+        "avg_strength": 0.7171
+      },
+      {
+        "head": 7,
+        "avg_strength": 0.7061
+      },
+      {
+        "head": 12,
+        "avg_strength": 0.6611
+      },
+      {
+        "head": 13,
+        "avg_strength": 0.6418
+      },
+      {
+        "head": 4,
+        "avg_strength": 0.6093
+      },
+      {
+        "head": 5,
+        "avg_strength": 0.5801
+      },
+      {
+        "head": 0,
+        "avg_strength": 0.5756
+      },
+      {
+        "head": 1,
+        "avg_strength": 0.5737
+      },
+      {
+        "head": 14,
+        "avg_strength": 0.5262
+      }
+    ],
+    "layer_19": [
+      {
+        "head": 15,
+        "avg_strength": 1.4777
+      },
+      {
+        "head": 14,
+        "avg_strength": 1.1208
+      },
+      {
+        "head": 6,
+        "avg_strength": 1.0608
+      },
+      {
+        "head": 10,
+        "avg_strength": 0.8569
+      },
+      {
+        "head": 8,
+        "avg_strength": 0.8269
+      },
+      {
+        "head": 3,
+        "avg_strength": 0.7722
+      },
+      {
+        "head": 9,
+        "avg_strength": 0.7681
+      },
+      {
+        "head": 7,
+        "avg_strength": 0.7521
+      },
+      {
+        "head": 5,
+        "avg_strength": 0.7147
+      },
+      {
+        "head": 4,
+        "avg_strength": 0.7042
+      },
+      {
+        "head": 13,
+        "avg_strength": 0.6998
+      },
+      {
+        "head": 0,
+        "avg_strength": 0.6815
+      },
+      {
+        "head": 2,
+        "avg_strength": 0.598
+      },
+      {
+        "head": 1,
+        "avg_strength": 0.5913
+      },
+      {
+        "head": 12,
+        "avg_strength": 0.5839
+      },
+      {
+        "head": 11,
+        "avg_strength": 0.4773
+      }
+    ],
+    "layer_20": [
+      {
+        "head": 1,
+        "avg_strength": 2.6243
+      },
+      {
+        "head": 6,
+        "avg_strength": 1.5732
+      },
+      {
+        "head": 2,
+        "avg_strength": 1.4429
+      },
+      {
+        "head": 5,
+        "avg_strength": 0.8477
+      },
+      {
+        "head": 7,
+        "avg_strength": 0.8254
+      },
+      {
+        "head": 15,
+        "avg_strength": 0.8034
+      },
+      {
+        "head": 13,
+        "avg_strength": 0.7937
+      },
+      {
+        "head": 12,
+        "avg_strength": 0.7482
+      },
+      {
+        "head": 8,
+        "avg_strength": 0.7306
+      },
+      {
+        "head": 14,
+        "avg_strength": 0.7085
+      },
+      {
+        "head": 3,
+        "avg_strength": 0.696
+      },
+      {
+        "head": 11,
+        "avg_strength": 0.6628
+      },
+      {
+        "head": 10,
+        "avg_strength": 0.6228
+      },
+      {
+        "head": 9,
+        "avg_strength": 0.6046
+      },
+      {
+        "head": 0,
+        "avg_strength": 0.5684
+      },
+      {
+        "head": 4,
+        "avg_strength": 0.5321
+      }
+    ],
+    "layer_21": [
+      {
+        "head": 1,
+        "avg_strength": 2.1011
+      },
+      {
+        "head": 6,
+        "avg_strength": 1.4981
+      },
+      {
+        "head": 12,
+        "avg_strength": 1.343
+      },
+      {
+        "head": 14,
+        "avg_strength": 1.316
+      },
+      {
+        "head": 7,
+        "avg_strength": 1.1164
+      },
+      {
+        "head": 13,
+        "avg_strength": 0.9784
+      },
+      {
+        "head": 4,
+        "avg_strength": 0.864
+      },
+      {
+        "head": 9,
+        "avg_strength": 0.8147
+      },
+      {
+        "head": 0,
+        "avg_strength": 0.7867
+      },
+      {
+        "head": 3,
+        "avg_strength": 0.7824
+      },
+      {
+        "head": 10,
+        "avg_strength": 0.7727
+      },
+      {
+        "head": 15,
+        "avg_strength": 0.7276
+      },
+      {
+        "head": 8,
+        "avg_strength": 0.6601
+      },
+      {
+        "head": 2,
+        "avg_strength": 0.6349
+      },
+      {
+        "head": 5,
+        "avg_strength": 0.5921
+      },
+      {
+        "head": 11,
+        "avg_strength": 0.5618
+      }
+    ],
+    "layer_22": [
+      {
+        "head": 2,
+        "avg_strength": 2.2289
+      },
+      {
+        "head": 8,
+        "avg_strength": 1.8224
+      },
+      {
+        "head": 14,
+        "avg_strength": 1.8026
+      },
+      {
+        "head": 13,
+        "avg_strength": 1.5918
+      },
+      {
+        "head": 15,
+        "avg_strength": 1.4536
+      },
+      {
+        "head": 5,
+        "avg_strength": 1.4208
+      },
+      {
+        "head": 4,
+        "avg_strength": 1.3974
+      },
+      {
+        "head": 1,
+        "avg_strength": 1.3033
+      },
+      {
+        "head": 6,
+        "avg_strength": 1.1983
+      },
+      {
+        "head": 3,
+        "avg_strength": 1.1529
+      },
+      {
+        "head": 10,
+        "avg_strength": 1.0886
+      },
+      {
+        "head": 12,
+        "avg_strength": 1.0411
+      },
+      {
+        "head": 9,
+        "avg_strength": 0.9333
+      },
+      {
+        "head": 0,
+        "avg_strength": 0.9202
+      },
+      {
+        "head": 11,
+        "avg_strength": 0.8819
+      },
+      {
+        "head": 7,
+        "avg_strength": 0.8201
+      }
+    ],
+    "layer_23": [
+      {
+        "head": 6,
+        "avg_strength": 13.0258
+      },
+      {
+        "head": 5,
+        "avg_strength": 11.4965
+      },
+      {
+        "head": 4,
+        "avg_strength": 4.5218
+      },
+      {
+        "head": 3,
+        "avg_strength": 2.7524
+      },
+      {
+        "head": 2,
+        "avg_strength": 2.4766
+      },
+      {
+        "head": 12,
+        "avg_strength": 2.2552
+      },
+      {
+        "head": 9,
+        "avg_strength": 2.0362
+      },
+      {
+        "head": 8,
+        "avg_strength": 2.0354
+      },
+      {
+        "head": 15,
+        "avg_strength": 2.0304
+      },
+      {
+        "head": 0,
+        "avg_strength": 1.5878
+      },
+      {
+        "head": 10,
+        "avg_strength": 1.4536
+      },
+      {
+        "head": 13,
+        "avg_strength": 1.4395
+      },
+      {
+        "head": 7,
+        "avg_strength": 1.4123
+      },
+      {
+        "head": 11,
+        "avg_strength": 1.3801
+      },
+      {
+        "head": 14,
+        "avg_strength": 1.3682
+      },
+      {
+        "head": 1,
+        "avg_strength": 1.1071
+      }
+    ]
+  }
+}
