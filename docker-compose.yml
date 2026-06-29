@@ -24,8 +24,18 @@ services:
     volumes:
       - ./models:/models
       - ./output:/output
+      - ./analyze.py:/app/analyze.py
+      - ./analysis.py:/app/analysis.py
     environment:
       - HF_HOME=/models
       - HF_HUB_OFFLINE=1
       - MODEL_NAME=gpt2-medium
       - INPUT_TEXT=The acronym OSI stands for
+      - TARGET_LAYER=5
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
